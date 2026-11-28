@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/Utkarsh566/Leetcode/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/Utkarsh566/Leetcode/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/Utkarsh566/Leetcode/tree/master/0523-continuous-subarray-sum) |
+| [1323-maximum-69-number](https://github.com/Utkarsh566/Leetcode/tree/master/1323-maximum-69-number) |
 | [2235-add-two-integers](https://github.com/Utkarsh566/Leetcode/tree/master/2235-add-two-integers) |
 ## Array
 |  |
@@ -300,6 +301,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/Utkarsh566/Leetcode/tree/master/0011-container-with-most-water) |
 | [0134-gas-station](https://github.com/Utkarsh566/Leetcode/tree/master/0134-gas-station) |
+| [1323-maximum-69-number](https://github.com/Utkarsh566/Leetcode/tree/master/1323-maximum-69-number) |
 ## Number Theory
 |  |
 | ------- |
