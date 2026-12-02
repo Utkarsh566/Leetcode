@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/Utkarsh566/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0605-can-place-flowers](https://github.com/Utkarsh566/Leetcode/tree/master/0605-can-place-flowers) |
 | [0704-binary-search](https://github.com/Utkarsh566/Leetcode/tree/master/0704-binary-search) |
+| [0860-lemonade-change](https://github.com/Utkarsh566/Leetcode/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/Utkarsh566/Leetcode/tree/master/0875-koko-eating-bananas) |
 | [0912-sort-an-array](https://github.com/Utkarsh566/Leetcode/tree/master/0912-sort-an-array) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Utkarsh566/Leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -303,6 +304,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/Utkarsh566/Leetcode/tree/master/0011-container-with-most-water) |
 | [0134-gas-station](https://github.com/Utkarsh566/Leetcode/tree/master/0134-gas-station) |
 | [0605-can-place-flowers](https://github.com/Utkarsh566/Leetcode/tree/master/0605-can-place-flowers) |
+| [0860-lemonade-change](https://github.com/Utkarsh566/Leetcode/tree/master/0860-lemonade-change) |
 | [1323-maximum-69-number](https://github.com/Utkarsh566/Leetcode/tree/master/1323-maximum-69-number) |
 ## Number Theory
 |  |
