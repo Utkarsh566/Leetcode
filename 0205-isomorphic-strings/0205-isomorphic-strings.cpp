@@ -17,7 +17,6 @@ public:
             if(mp2.count(t[i]) && mp2[t[i]] != s[i]) {
                 return false;
             }
-
             mp1[s[i]] = t[i];
             mp2[t[i]] = s[i];
         }
