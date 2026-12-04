@@ -13,6 +13,7 @@ public:
             if(mp1.count(s[i]) && mp1[s[i]] != t[i]) {
                 return false;
             }
+            
             if(mp2.count(t[i]) && mp2[t[i]] != s[i]) {
                 return false;
             }
