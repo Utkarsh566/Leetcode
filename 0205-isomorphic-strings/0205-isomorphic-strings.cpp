@@ -5,7 +5,6 @@ public:
         if(s.length() != t.length()) {
             return false;
         }
-
         unordered_map<char,char> mp1, mp2;
 
         for(int i = 0; i < s.length(); i++) {
@@ -13,7 +12,7 @@ public:
             if(mp1.count(s[i]) && mp1[s[i]] != t[i]) {
                 return false;
             }
-            
+
             if(mp2.count(t[i]) && mp2[t[i]] != s[i]) {
                 return false;
             }
