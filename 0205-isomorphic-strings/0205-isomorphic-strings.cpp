@@ -21,7 +21,6 @@ public:
             mp1[s[i]] = t[i];
             mp2[t[i]] = s[i];
         }
-
         return true;
     }
 };
