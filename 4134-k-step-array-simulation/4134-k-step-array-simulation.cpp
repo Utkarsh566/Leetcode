@@ -20,10 +20,8 @@ public:
                     updated[i]--;
                 }
             }
-
             nums = updated;
         }
-
         return nums;
     }
 };
