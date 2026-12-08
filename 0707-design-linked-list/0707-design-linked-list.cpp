@@ -18,9 +18,7 @@ public:
     MyLinkedList() {
         head = nullptr;
         size = 0;
-    }
-
-   
+    }  
     int get(int index) {
         if(index < 0 || index >= size) {
             return -1;
