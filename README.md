@@ -367,4 +367,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0707-design-linked-list](https://github.com/Utkarsh566/Leetcode/tree/master/0707-design-linked-list) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/Utkarsh566/Leetcode/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
